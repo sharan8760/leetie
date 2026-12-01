@@ -4,7 +4,7 @@
 // Tags     : Hash Table, String, Counting
 // Link     : https://leetcode.com/problems/check-if-all-characters-have-equal-number-of-occurrences/
 // Runtime  : 2 ms (beats 84%)
-// Memory   : 42728000 (beats 72%)
+// Memory   : 42668000 (beats 81%)
 // Language : java
 // Copyright: (c) 2026 sharan8760. All rights reserved.
 // Synced by: leetie
@@ -31,3 +31,4 @@ class Solution {
         return true;
     }
 }
+  
