@@ -2,7 +2,7 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 34 Solved
+## Progress Summary: 35 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
@@ -13,6 +13,7 @@
 | count-elements-with-maximum-frequency | Count Elements With Maximum Frequency | Easy | java | [Problem](https://leetcode.com/problems/count-elements-with-maximum-frequency/) | [Solution](./solutions/Easy/3005-count-elements-with-maximum-frequency/solution.java) |
 | cyclically-rotating-a-grid | Cyclically Rotating a Grid | Medium | java | [Problem](https://leetcode.com/problems/cyclically-rotating-a-grid/) | [Solution](./solutions/Medium/1914-cyclically-rotating-a-grid/solution.java) |
 | find-all-duplicates-in-an-array | Find All Duplicates in an Array | Medium | java | [Problem](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | [Solution](./solutions/Medium/0442-find-all-duplicates-in-an-array/solution.java) |
+| find-lucky-integer-in-an-array | Find Lucky Integer in an Array | Easy | java | [Problem](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | [Solution](./solutions/Easy/1394-find-lucky-integer-in-an-array/solution.java) |
 | find-the-length-of-the-longest-common-prefix | Find the Length of the Longest Common Prefix | Medium | java | [Problem](https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix/) | [Solution](./solutions/Medium/3043-find-the-length-of-the-longest-common-prefix/solution.java) |
 | find-the-prefix-common-array-of-two-arrays | Find the Prefix Common Array of Two Arrays | Medium | java | [Problem](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/) | [Solution](./solutions/Medium/2657-find-the-prefix-common-array-of-two-arrays/solution.java) |
 | jump-game-iii | Jump Game III | Medium | java | [Problem](https://leetcode.com/problems/jump-game-iii/) | [Solution](./solutions/Medium/1306-jump-game-iii/solution.java) |
