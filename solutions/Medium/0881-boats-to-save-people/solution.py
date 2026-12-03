@@ -3,8 +3,8 @@
 # Difficulty: Medium
 # Tags     : Array, Two Pointers, Greedy, Sorting, Timsort
 # Link     : https://leetcode.com/problems/boats-to-save-people/
-# Runtime  : 68 ms (beats 83%)
-# Memory   : 16180000 (beats 96%)
+# Runtime  : 73 ms (beats 24%)
+# Memory   : 16212000 (beats 86%)
 # Language : python
 # Copyright: (c) 2026 sharan8760. All rights reserved.
 # Synced by: leetie
