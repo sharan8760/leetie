@@ -2,12 +2,13 @@
 
 > *Automatically synced by [leetie](https://github.com/leetie/leetie).*
 
-## Progress Summary: 37 Solved
+## Progress Summary: 38 Solved
 
 | Slug | Problem | Difficulty | Language | Problem Link | Solution Code |
 |------|---------|-----------|----------|--------------|---------------|
 | apple-redistribution-into-boxes | Apple Redistribution into Boxes | Easy | java | [Problem](https://leetcode.com/problems/apple-redistribution-into-boxes/) | [Solution](./solutions/Easy/3074-apple-redistribution-into-boxes/solution.java) |
 | apply-operations-on-array-to-maximize-sum-of-squares | Apply Operations on Array to Maximize Sum of Squares | Hard | java | [Problem](https://leetcode.com/problems/apply-operations-on-array-to-maximize-sum-of-squares/) | [Solution](./solutions/Hard/2897-apply-operations-on-array-to-maximize-sum-of-squares/solution.java) |
+| boats-to-save-people | Boats to Save People | Medium | python | [Problem](https://leetcode.com/problems/boats-to-save-people/) | [Solution](./solutions/Medium/0881-boats-to-save-people/solution.py) |
 | check-if-all-characters-have-equal-number-of-occurrences | Check if All Characters Have Equal Number of Occurrences | Easy | java | [Problem](https://leetcode.com/problems/check-if-all-characters-have-equal-number-of-occurrences/) | [Solution](./solutions/Easy/1941-check-if-all-characters-have-equal-number-of-occurrences/solution.java) |
 | check-if-array-is-good | Check if Array is Good | Easy | java | [Problem](https://leetcode.com/problems/check-if-array-is-good/) | [Solution](./solutions/Easy/2784-check-if-array-is-good/solution.java) |
 | count-elements-with-maximum-frequency | Count Elements With Maximum Frequency | Easy | java | [Problem](https://leetcode.com/problems/count-elements-with-maximum-frequency/) | [Solution](./solutions/Easy/3005-count-elements-with-maximum-frequency/solution.java) |
